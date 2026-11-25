@@ -1,4 +1,6 @@
-# Docker Challenge — Repositorio plantilla
+# Taller Docker Challenge — Repositorio plantilla
+**Estudiante:** Juan Manuel Cardona Patiño
+**Código:** 2369559
 
 Este repositorio contiene una aplicación Flask ya implementada y un evaluador para el taller. Tu tarea es crear `Dockerfile` y `docker-compose.yml`.
 
