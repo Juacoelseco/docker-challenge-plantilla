@@ -6,7 +6,7 @@ from psycopg2.extras import RealDictCursor
 
 app = Flask(__name__)
 DB = os.environ.get(
-    "DATABASE_URL", 
+    "DATABASE_URL",
     "postgresql://challenge:challengepass@localhost:5432/challenge"
 )
 
